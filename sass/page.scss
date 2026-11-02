@@ -1,0 +1,43 @@
+.main {
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  padding: 3rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+
+  &__title {
+    font-size: 10rem;
+    font-weight: 500;
+    letter-spacing: 0.7rem;
+    text-shadow: 6px 6px 0 rgba(68, 68, 78, 0.4);
+  }
+
+  &__subtitle {
+    font-weight: 500;
+    font-size: 4rem;
+    letter-spacing: 0.3rem;
+  }
+}
+
+.game {
+  margin-top: 7rem;
+}
+
+.game-interact {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.check {
+  padding: 1rem 2rem;
+}
+
+.reset {
+  align-self: start;
+}

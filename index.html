@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="app.css" />
+    <title>Le Juste Prix</title>
+  </head>
+  <body>
+    <div class="main">
+      <header class="header">
+        <button class="game-button reset">Recommencer</button>
+        <h1 class="header__title">Le Juste Prix</h1>
+        <h2 class="header__subtitle">
+          Devine le nombre mystère (entre 1 et 100)
+        </h2>
+      </header>
+      <main class="game">
+        <!-- center of the game -->
+        <div class="center-layout">
+          <div class="mystery-number">
+            <span class="mystery-number__display"></span>
+          </div>
+          <div class="feedback">
+            <span class="feedback__text"></span>
+            <img src="#" alt="icon" class="feedback__icon" />
+          </div>
+        </div>
+        <!-- footer of the game -->
+        <div class="spaced-layout">
+          <div class="game-interact">
+            <input type="number" class="game-input" maxlength="2" min="0" />
+            <button class="game-button check">Validez</button>
+          </div>
+          <div class="scores">
+            <div class="scores__element">
+              <img src="img/coeur.png" alt="heart" class="scores__icon" />
+              <div class="scores__text">Vies :</div>
+              <div class="scores__value lives"></div>
+            </div>
+
+            <div class="scores__element">
+              <img
+                src="img/trophee.png"
+                alt="best-score"
+                class="scores__icon"
+              />
+              <div class="scores__text">Meilleur score :</div>
+              <div class="scores__value best-score"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

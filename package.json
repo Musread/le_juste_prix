@@ -1,0 +1,15 @@
+{
+  "name": "le_juste_prix",
+  "version": "1.0.0",
+  "description": "A simple game",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "css:compile": "sass app.scss app.css -w"
+  },
+  "author": "musread",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.107.0"
+  }
+}

@@ -1,0 +1,86 @@
+.mystery-number {
+  position: relative;
+  background-color: #f4e9d7;
+  width: 20rem;
+  height: 20rem;
+  border: 10px solid var(--primary-color);
+
+  &__display {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-shadow: 6px 6px 0 rgba(68, 68, 78, 0.4);
+    letter-spacing: 0.7rem;
+    font-size: 15rem;
+  }
+}
+
+.feedback {
+  display: flex;
+  justify-content: end;
+  gap: 2.5rem;
+  min-height: 53.5px;
+
+  &__text {
+    color: var(--secondary-color);
+    font-size: 5rem;
+    letter-spacing: 0.4rem;
+  }
+
+  &__icon {
+    width: 7rem;
+  }
+}
+
+.game-input {
+  outline: none;
+  font-family: inherit;
+  color: inherit;
+  font-size: 5rem;
+  border: 5px solid var(--primary-color);
+  width: 20rem;
+  height: 8rem;
+  text-align: center;
+
+  &::-webkit-inner-spin-button {
+    display: none;
+  }
+}
+
+.game-button {
+  position: relative;
+  font-family: inherit;
+  font-size: 3rem;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 0.5rem;
+  color: inherit;
+  background-color: var(--btn-color);
+  border-style: none;
+  border-bottom: 8px solid var(--primary-color);
+  cursor: pointer;
+
+  &:active {
+    border-bottom: 8px solid transparent;
+    transform: translateY(8px);
+  }
+}
+
+.scores {
+  align-self: end;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  font-size: 4rem;
+
+  &__element {
+    display: flex;
+    gap: 2rem;
+  }
+
+  &__icon {
+    width: 4rem;
+  }
+}

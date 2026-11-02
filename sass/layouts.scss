@@ -1,0 +1,13 @@
+.center-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+.spaced-layout {
+  margin-top: 10rem;
+  padding: 0 20rem;
+  display: flex;
+  justify-content: space-between;
+}

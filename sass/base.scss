@@ -1,0 +1,22 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #44444e;
+  --secondary-color: #fefaf3;
+
+  --bg-color: #d97d55;
+  --btn-color: #6fa4af;
+}
+
+html {
+  font-family: "Jersey 10", sans-serif;
+  font-size: 62.5%;
+  color: var(--primary-color);
+  outline: none;
+}

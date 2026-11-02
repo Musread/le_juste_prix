@@ -1,0 +1,163 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #44444e;
+  --secondary-color: #fefaf3;
+  --bg-color: #d97d55;
+  --btn-color: #6fa4af;
+}
+
+html {
+  font-family: "Jersey 10", sans-serif;
+  font-size: 62.5%;
+  color: var(--primary-color);
+  outline: none;
+}
+
+.main {
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  padding: 3rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+.header__title {
+  font-size: 10rem;
+  font-weight: 500;
+  letter-spacing: 0.7rem;
+  text-shadow: 6px 6px 0 rgba(68, 68, 78, 0.4);
+}
+.header__subtitle {
+  font-weight: 500;
+  font-size: 4rem;
+  letter-spacing: 0.3rem;
+}
+
+.game {
+  margin-top: 7rem;
+}
+
+.game-interact {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.check {
+  padding: 1rem 2rem;
+}
+
+.reset {
+  align-self: start;
+}
+
+.center-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+.spaced-layout {
+  margin-top: 10rem;
+  padding: 0 20rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.mystery-number {
+  position: relative;
+  background-color: #f4e9d7;
+  width: 20rem;
+  height: 20rem;
+  border: 10px solid var(--primary-color);
+}
+.mystery-number__display {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-shadow: 6px 6px 0 rgba(68, 68, 78, 0.4);
+  letter-spacing: 0.7rem;
+  font-size: 15rem;
+}
+
+.feedback {
+  display: flex;
+  justify-content: end;
+  gap: 2.5rem;
+  min-height: 53.5px;
+}
+.feedback__text {
+  color: var(--secondary-color);
+  font-size: 5rem;
+  letter-spacing: 0.4rem;
+}
+.feedback__icon {
+  width: 7rem;
+}
+
+.game-input {
+  outline: none;
+  font-family: inherit;
+  color: inherit;
+  font-size: 5rem;
+  border: 5px solid var(--primary-color);
+  width: 20rem;
+  height: 8rem;
+  text-align: center;
+}
+.game-input::-webkit-inner-spin-button {
+  display: none;
+}
+
+.game-button {
+  position: relative;
+  font-family: inherit;
+  font-size: 3rem;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 0.5rem;
+  color: inherit;
+  background-color: var(--btn-color);
+  border-style: none;
+  border-bottom: 8px solid var(--primary-color);
+  cursor: pointer;
+}
+.game-button:active {
+  border-bottom: 8px solid transparent;
+  transform: translateY(8px);
+}
+
+.scores {
+  align-self: end;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  font-size: 4rem;
+}
+.scores__element {
+  display: flex;
+  gap: 2rem;
+}
+.scores__icon {
+  width: 4rem;
+}
+
+.greater-color {
+  color: #d9361e;
+}
+
+/*# sourceMappingURL=app.css.map */
