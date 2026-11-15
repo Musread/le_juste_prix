@@ -1,3 +1,23 @@
-.greater-color {
-  color: #d9361e;
+.bg-base {
+  background-color: var(--bg-color-base);
+}
+
+.bg-loose {
+  background-color: var(--bg-color-loose);
+}
+
+.bg-win {
+  background-color: var(--bg-color-win);
+}
+
+.bg-champion {
+  background-image: url("img/fond_champion.png");
+}
+
+.invisible {
+  opacity: 0;
+}
+
+.nearly-transparent {
+  opacity: 0.3;
 }

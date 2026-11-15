@@ -9,7 +9,9 @@
 :root {
   --primary-color: #44444e;
   --secondary-color: #fefaf3;
-  --bg-color: #d97d55;
+  --bg-color-base: #d97d55;
+  --bg-color-loose: #d25d5d;
+  --bg-color-win: #76c457;
   --btn-color: #6fa4af;
 }
 
@@ -22,8 +24,8 @@ html {
 
 .main {
   min-height: 100vh;
-  background-color: var(--bg-color);
-  padding: 3rem;
+  padding: 2rem 3rem 5rem;
+  position: relative;
 }
 
 .header {
@@ -59,7 +61,10 @@ html {
 }
 
 .reset {
-  align-self: start;
+  position: absolute;
+  top: 5rem;
+  left: 5rem;
+  padding: 2rem 3rem;
 }
 
 .center-layout {
@@ -70,35 +75,61 @@ html {
 }
 
 .spaced-layout {
-  margin-top: 10rem;
+  margin-top: 7rem;
   padding: 0 20rem;
   display: flex;
   justify-content: space-between;
 }
 
-.mystery-number {
+.product {
   position: relative;
   background-color: #f4e9d7;
-  width: 20rem;
-  height: 20rem;
+  width: 27rem;
+  height: 27rem;
   border: 10px solid var(--primary-color);
 }
-.mystery-number__display {
-  content: "";
+.product__item {
   position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+.product__price {
+  position: absolute;
+  z-index: 2;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   text-shadow: 6px 6px 0 rgba(68, 68, 78, 0.4);
   letter-spacing: 0.7rem;
+  display: flex;
+  align-items: baseline;
   font-size: 15rem;
+}
+.product__image {
+  width: 13rem;
+}
+.product__name {
+  font-size: 4rem;
+  text-align: center;
+}
+.product__number {
+  font-size: 15rem;
+}
+.product__currency {
+  font-size: 8rem;
 }
 
 .feedback {
   display: flex;
-  justify-content: end;
+  align-items: end;
   gap: 2.5rem;
-  min-height: 53.5px;
+  height: 6rem;
 }
 .feedback__text {
   color: var(--secondary-color);
@@ -106,7 +137,7 @@ html {
   letter-spacing: 0.4rem;
 }
 .feedback__icon {
-  width: 7rem;
+  width: 6rem;
 }
 
 .game-input {
@@ -124,7 +155,6 @@ html {
 }
 
 .game-button {
-  position: relative;
   font-family: inherit;
   font-size: 3rem;
   text-transform: uppercase;
@@ -133,12 +163,12 @@ html {
   color: inherit;
   background-color: var(--btn-color);
   border-style: none;
-  border-bottom: 8px solid var(--primary-color);
+  border-bottom: 6px solid var(--primary-color);
   cursor: pointer;
 }
 .game-button:active {
-  border-bottom: 8px solid transparent;
-  transform: translateY(8px);
+  border-bottom: 6px solid transparent;
+  transform: translateY(6px);
 }
 
 .scores {
@@ -153,11 +183,32 @@ html {
   gap: 2rem;
 }
 .scores__icon {
-  width: 4rem;
+  height: 4.5rem;
+  width: 4.5rem;
 }
 
-.greater-color {
-  color: #d9361e;
+.bg-base {
+  background-color: var(--bg-color-base);
+}
+
+.bg-loose {
+  background-color: var(--bg-color-loose);
+}
+
+.bg-win {
+  background-color: var(--bg-color-win);
+}
+
+.bg-champion {
+  background-image: url("img/fond_champion.png");
+}
+
+.invisible {
+  opacity: 0;
+}
+
+.nearly-transparent {
+  opacity: 0.3;
 }
 
 /*# sourceMappingURL=app.css.map */

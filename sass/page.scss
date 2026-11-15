@@ -1,7 +1,7 @@
 .main {
   min-height: 100vh;
-  background-color: var(--bg-color);
-  padding: 3rem;
+  padding: 2rem 3rem 5rem;
+  position: relative;
 }
 
 .header {
@@ -39,5 +39,8 @@
 }
 
 .reset {
-  align-self: start;
+  position: absolute;
+  top: 5rem;
+  left: 5rem;
+  padding: 2rem 3rem;
 }

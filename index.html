@@ -9,23 +9,34 @@
       href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
     <link rel="stylesheet" href="app.css" />
     <title>Le Juste Prix</title>
   </head>
   <body>
-    <div class="main">
+    <div class="main bg-base">
+      <button class="game-button reset">Recommencer</button>
       <header class="header">
-        <button class="game-button reset">Recommencer</button>
         <h1 class="header__title">Le Juste Prix</h1>
         <h2 class="header__subtitle">
-          Devine le nombre mystère (entre 1 et 100)
+          Devine le prix du produit (entre 1 et 1000)
         </h2>
       </header>
       <main class="game">
         <!-- center of the game -->
         <div class="center-layout">
-          <div class="mystery-number">
-            <span class="mystery-number__display"></span>
+          <div class="product">
+            <div class="product__item">
+              <img src="img/sushi.png" alt="product" class="product__image" />
+              <span class="product__name">Sushi</span>
+            </div>
+            <div class="product__price invisible">
+              <span class="product__number"></span>
+              <span class="product__currency">€</span>
+            </div>
           </div>
           <div class="feedback">
             <span class="feedback__text"></span>
@@ -35,19 +46,23 @@
         <!-- footer of the game -->
         <div class="spaced-layout">
           <div class="game-interact">
-            <input type="number" class="game-input" maxlength="2" min="0" />
+            <input type="number" class="game-input" maxlength="3" />
             <button class="game-button check">Validez</button>
           </div>
           <div class="scores">
             <div class="scores__element">
-              <img src="img/coeur.png" alt="heart" class="scores__icon" />
+              <img
+                src="img/coeur.png"
+                alt="heart"
+                class="scores__icon heart-icon"
+              />
               <div class="scores__text">Vies :</div>
               <div class="scores__value lives"></div>
             </div>
 
             <div class="scores__element">
               <img
-                src="img/trophee.png"
+                src="img/best_score_trophee.png"
                 alt="best-score"
                 class="scores__icon"
               />
@@ -58,5 +73,8 @@
         </div>
       </main>
     </div>
+    <script src="base.js"></script>
+    <script src="tools.js"></script>
+    <script src="game.js"></script>
   </body>
 </html>
