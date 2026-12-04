@@ -61,21 +61,20 @@ function gameOver() {
 // ********************************************** GAME **********************************************
 function victory() {
   gameOver();
-  gagne();
+  sequence_1(); // GAGNE
 }
 
 function wrongAnwser() {
-  if (parseInt(input.value) > productPrice) {
-    plusPetit();
-    if (lives === 0) {
-      gameOver();
-      perdu();
-    }
+  sequence_2();
+  // si plus de vie, alors perdu
+  if (lives === 0) {
+    gameOver();
+    sequence_5();
   } else {
-    plusGrand();
-    if (lives === 0) {
-      gameOver();
-      perdu();
+    if (parseInt(input.value) > productPrice) {
+      sequence_3(); // c'est moins
+    } else {
+      sequence_4(); // c'est plus
     }
   }
 }
