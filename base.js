@@ -23,7 +23,6 @@ let productPrice = 89;
 let bestScore = 0;
 let lives = getDefaultLives();
 let gameFinished = false;
-let alreadyWin = false;
 
 const animations = ["shakeX", "headShake"];
 
@@ -46,7 +45,7 @@ function reset() {
   input.value = "";
   lives = getDefaultLives();
   livesElement.textContent = lives;
-  main.classList.remove("bg-win", "bg-loose", "bg-champion");
+  main.classList.remove("bg-win", "bg-loose");
   main.classList.add("bg-base");
   gameFinished = false;
 }
@@ -59,23 +58,10 @@ function gameOver() {
   gameFinished = true;
 }
 
-function enregistrerLaGagne() {
-  alreadyWin = true;
-}
-
 // ********************************************** GAME **********************************************
 function victory() {
   gameOver();
-  if (lives > bestScore) {
-    if (alreadyWin) {
-      nouveauChampion();
-    } else {
-      premiereGagne();
-      enregistrerLaGagne();
-    }
-  } else {
-    gagne();
-  }
+  gagne();
 }
 
 function wrongAnwser() {

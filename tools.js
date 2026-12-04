@@ -92,12 +92,8 @@ function couleurArrierePlan(couleur) {
       main.classList.remove("bg-base", "bg-win", "bg-champion");
       main.classList.add("bg-loose");
       break;
-    case "multicolore":
-      main.classList.remove("bg-base", "bg-win", "bg-loose");
-      main.classList.add("bg-champion");
-      break;
     default:
-      console.log("Mauvaise couleur indiquee !");
+      console.log("Mauvaise couleur indiquée");
   }
 }
 
@@ -118,7 +114,7 @@ function animerMessage(animation) {
       feedbackArea.classList.add("animate__animated", "animate__slideInUp");
       break;
     default:
-      console.log("No animations found");
+      console.log("Aucune animation trouvée");
   }
 }
 

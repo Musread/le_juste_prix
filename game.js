@@ -23,6 +23,7 @@ function gagne() {
   mettreProduitEnTransparence();
   couleurArrierePlan("vert");
   afficherPrix();
+  meilleurScore();
 }
 
 function perdu() {
@@ -33,19 +34,4 @@ function perdu() {
   animerMessage("apparition_fantome");
   afficherPrix();
   mettreProduitEnTransparence();
-}
-
-function nouveauChampion() {
-  afficherMessage("NOUVEAU CHAMPION !");
-  couleurMessage("blanc");
-  afficherIcone("couronne");
-  couleurArrierePlan("multicolore");
-  afficherPrix();
-  mettreProduitEnTransparence();
-  meilleurScore();
-}
-
-function premiereGagne() {
-  gagne();
-  meilleurScore();
 }
