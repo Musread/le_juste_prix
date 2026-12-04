@@ -5,6 +5,7 @@ const main = document.querySelector(".main");
 const mysteryNumberElement = document.querySelector(".mystery-number__display");
 const productName = document.querySelector(".product__name");
 const productItemElement = document.querySelector(".product__item");
+const productNameElement = document.querySelector(".product__name");
 const productImageElement = document.querySelector(".product__image");
 const productPriceElement = document.querySelector(".product__price");
 const productNumberElement = document.querySelector(".product__number");
@@ -19,7 +20,14 @@ const checkButton = document.querySelector(".check");
 const resetButton = document.querySelector(".reset");
 
 // ********************************************** STATE VARIABLES **********************************************
-let productPrice = 89;
+
+// let item = items[Math.trunc(Math.random() * items.length)];
+let item = {
+  id: "sushi",
+  name: "Sushi",
+  img: "img/items/sushi.png",
+  price: 4,
+};
 let bestScore = 0;
 let lives = getDefaultLives();
 let gameFinished = false;
@@ -27,16 +35,24 @@ let gameFinished = false;
 const animations = ["shakeX", "headShake"];
 
 // ********************************************** UTIL FUNCTIONS **********************************************
+function assignItem(item) {
+  productImageElement.src = item.img;
+  productNumberElement.textContent = item.price;
+  productNameElement.textContent = item.name;
+}
+
 function init() {
+  assignItem(item);
   feedbackText.style.visibility = "hidden";
   feedbackIcon.style.visibility = "hidden";
   livesElement.textContent = lives;
   bestScoreElement.textContent = bestScore;
   input.value = "";
-  productNumberElement.textContent = productPrice;
 }
 
 function reset() {
+  item = items[Math.trunc(Math.random() * items.length)];
+  assignItem(item);
   productPriceElement.classList.add("invisible");
   productItemElement.classList.remove("nearly-transparent");
   feedbackText.style.visibility = "hidden";
@@ -71,7 +87,7 @@ function wrongAnwser() {
     gameOver();
     sequence_5();
   } else {
-    if (parseInt(input.value) > productPrice) {
+    if (parseInt(input.value) > item.price) {
       sequence_3(); // c'est moins
     } else {
       sequence_4(); // c'est plus
@@ -81,7 +97,7 @@ function wrongAnwser() {
 
 function game() {
   if (!gameFinished) {
-    if (parseInt(input.value) != productPrice) {
+    if (parseInt(input.value) != item.price) {
       wrongAnwser();
     } else {
       victory();

@@ -60,21 +60,21 @@ function couleurMessage(couleur) {
   }
 }
 
-function afficherIcone(icone) {
+function afficherImage(imageName) {
   feedbackIcon.style.visibility = "visible";
-  feedbackIcon.src = `img/${icone}.png`;
+  feedbackIcon.src = `img/${imageName}.png`;
 }
 
 function retraitVie() {
   livesElement.textContent = --lives;
 }
 
-function effacerIcone() {
+function effacerImage() {
   feedbackIcon.style.display = "none";
 }
 
 function afficherPrix() {
-  productNumberElement.textContent = productPrice;
+  productNumberElement.textContent = item.price;
   productPriceElement.classList.remove("invisible");
 }
 

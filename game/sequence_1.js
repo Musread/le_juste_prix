@@ -1,7 +1,7 @@
 function sequence_1() {
   afficherMessage("GAGNÉ !");
   couleurMessage("blanc");
-  afficherIcone("coupe");
+  afficherImage("coupe");
   mettreProduitEnTransparence();
   couleurArrierePlan("vert");
   afficherPrix();
