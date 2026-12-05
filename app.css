@@ -109,7 +109,6 @@ html {
   letter-spacing: 0.7rem;
   display: flex;
   align-items: baseline;
-  font-size: 15rem;
 }
 .product__image {
   width: 13rem;
@@ -119,7 +118,7 @@ html {
   text-align: center;
 }
 .product__number {
-  font-size: 15rem;
+  font-size: 12rem;
 }
 .product__currency {
   font-size: 8rem;
