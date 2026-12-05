@@ -5,5 +5,7 @@ function sequence_1() {
   mettreProduitEnTransparence();
   couleurArrierePlan("vert");
   afficherPrix();
-  meilleurScore();
+  if (lives > bestScore) {
+    meilleurScore();
+  }
 }
