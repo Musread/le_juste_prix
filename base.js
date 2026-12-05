@@ -21,13 +21,7 @@ const resetButton = document.querySelector(".reset");
 
 // ********************************************** STATE VARIABLES **********************************************
 
-// let item = items[Math.trunc(Math.random() * items.length)];
-let item = {
-  id: "sushi",
-  name: "Sushi",
-  img: "img/items/sushi.png",
-  price: 3,
-};
+let item = items[Math.trunc(Math.random() * items.length)];
 let bestScore = 0;
 let lives = getDefaultLives();
 let gameFinished = false;
