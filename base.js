@@ -26,7 +26,7 @@ let item = {
   id: "sushi",
   name: "Sushi",
   img: "img/items/sushi.png",
-  price: 4,
+  price: 3,
 };
 let bestScore = 0;
 let lives = getDefaultLives();

@@ -5,7 +5,7 @@ const items = [
     id: "sushi",
     name: "Sushi",
     img: "img/items/sushi.png",
-    price: 4,
+    price: 3,
   },
   {
     id: "playstation_1",
